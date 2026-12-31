@@ -38,7 +38,6 @@ The models were evaluated using a chronological future holdout rather than rando
 - Python
 - Flask
 - XGBoost
-- Random Forest
 - K-Means
 - Scikit-learn
 - Pandas
